@@ -55,3 +55,4 @@ Vídeos sem áudio para o fundo da primeira dobra, com emenda contínua no loop.
 | Vídeo | MP4 | Capa |
 |---|---|---|
 | Fundo desktop (16:9, 1080p) | https://eduardoschuman-glitch.github.io/Arquivos-Lumiere-Odonto/capa/fundo-desktop.mp4 | https://eduardoschuman-glitch.github.io/Arquivos-Lumiere-Odonto/capa/fundo-desktop.jpg (ou .webp) |
+| Fundo mobile (9:16, 1080p) | https://eduardoschuman-glitch.github.io/Arquivos-Lumiere-Odonto/capa/fundo-mobile.mp4 | https://eduardoschuman-glitch.github.io/Arquivos-Lumiere-Odonto/capa/fundo-mobile.jpg (ou .webp) |
