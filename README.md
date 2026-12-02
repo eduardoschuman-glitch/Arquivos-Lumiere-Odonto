@@ -47,3 +47,11 @@ Cada vídeo tem uma capa .jpg com o mesmo nome, para usar no atributo poster.
 | Depoimento João | https://eduardoschuman-glitch.github.io/Arquivos-Lumiere-Odonto/depoimentos/depoimento-joao.mp4 | https://eduardoschuman-glitch.github.io/Arquivos-Lumiere-Odonto/depoimentos/depoimento-joao.jpg |
 | Depoimento Lídia | https://eduardoschuman-glitch.github.io/Arquivos-Lumiere-Odonto/depoimentos/depoimento-lidia.mp4 | https://eduardoschuman-glitch.github.io/Arquivos-Lumiere-Odonto/depoimentos/depoimento-lidia.jpg |
 | Depoimento Neusa | https://eduardoschuman-glitch.github.io/Arquivos-Lumiere-Odonto/depoimentos/depoimento-neusa.mp4 | https://eduardoschuman-glitch.github.io/Arquivos-Lumiere-Odonto/depoimentos/depoimento-neusa.jpg |
+
+## Capa do site (fundo em loop)
+
+Vídeos sem áudio para o fundo da primeira dobra, com emenda contínua no loop. Usar com autoplay muted loop playsinline.
+
+| Vídeo | MP4 | Capa |
+|---|---|---|
+| Fundo desktop (16:9, 1080p) | https://eduardoschuman-glitch.github.io/Arquivos-Lumiere-Odonto/capa/fundo-desktop.mp4 | https://eduardoschuman-glitch.github.io/Arquivos-Lumiere-Odonto/capa/fundo-desktop.jpg (ou .webp) |
